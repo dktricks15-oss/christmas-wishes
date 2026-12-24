@@ -610,5 +610,65 @@
     "category": "Christmas",
     "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_102.webp",
     "isPremium": false
+  },
+  {
+    "id": 103,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_103.webp",
+    "isPremium": false
+  },
+  {
+    "id": 104,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_104.webp",
+    "isPremium": false
+  },
+  {
+    "id": 105,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_105.webp",
+    "isPremium": true
+  },
+  {
+    "id": 106,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_106.webp",
+    "isPremium": false
+  },
+  {
+    "id": 107,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_107.webp",
+    "isPremium": false
+  },
+  {
+    "id": 108,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_108.webp",
+    "isPremium": false
+  },
+  {
+    "id": 109,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_109.webp",
+    "isPremium": false
+  },
+  {
+    "id": 110,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_110.webp",
+    "isPremium": true
+  },
+  {
+    "id": 111,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_111.webp",
+    "isPremium": false
+  },
+  {
+    "id": 112,
+    "category": "Christmas",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/dktricks15-oss/christmas-wishes@main/christmas_photos/christmas_112.webp",
+    "isPremium": false
   }
 ]
